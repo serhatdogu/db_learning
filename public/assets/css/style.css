@@ -1,0 +1,81 @@
+/* General Reset */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* Header */
+header h1 {
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+header nav a {
+    margin-left: 15px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+header nav a:hover {
+    color: #0d6efd;
+}
+
+/* Footer */
+footer {
+    font-size: 0.9rem;
+}
+
+/* Cards */
+.card {
+    border-radius: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+/* Buttons */
+.btn {
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+/* Table */
+.table th {
+    font-weight: 600;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.2rem;
+    }
+    nav a {
+        margin-left: 10px;
+        font-size: 0.9rem;
+    }
+    .card {
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    header h1 {
+        font-size: 1rem;
+    }
+    nav a {
+        display: block;
+        margin: 5px 0;
+    }
+    .btn {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+}
